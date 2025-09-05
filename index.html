@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UI for Students</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>UI elements</h1>
+        <h2>IP-33 Yuliia Antiuk</h2>
+    </header>
+    <main>
+        <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    Radio Button
+                    <span>+</span>
+                </div>
+                <div class="accordion-body">
+                    <p>A radio button is a circular button that allows the user to select only one option from a set.
+                        When a radio button is selected, any previously selected button in the same group is deselected.
+                        It is commonly used in forms and surveys where only one choice is allowed (selecting gender, payment method, a correct answer, etc.).
+                    </p>
+
+                    <hr>
+
+                    <p>Select your gender:</p>
+                    <div class="radio-checkbox-group">
+                        <input type="radio" id="option1" name="radioGroup">
+                        <label for="option1">Male</label>
+                    </div>
+                    <div class="radio-checkbox-group">
+                        <input type="radio" id="option2" name="radioGroup">
+                        <label for="option2">Female</label>
+                    </div>
+                </div>
+        </div>
+
+        <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    Checkbox
+                    <span>+</span>
+                </div>
+                <div class="accordion-body">
+                    <p>A checkbox is a square button that allows the user to select one or more options from a set. Multiple checkboxes can be selected at the same time.
+                        When a checkbox is selected, it can be deselected by clicking it again.
+                        It is commonly used in forms and surveys where multiple choices are allowed (selecting hobbies, interests, etc.).
+                    </p>
+
+                    <hr>
+
+                    <p>Select your hobbies:</p>
+                    <div class="radio-checkbox-group">
+                        <input type="checkbox" id="hobby1" name="hobbies">
+                        <label for="hobby1">Reading</label>
+                    </div>
+                    <div class="radio-checkbox-group">
+                        <input type="checkbox" id="hobby2" name="hobbies">
+                        <label for="hobby2">Drawing</label>
+                    </div>
+                    <div class="radio-checkbox-group">
+                        <input type="checkbox" id="hobby3" name="hobbies">
+                        <label for="hobby3">Programming</label>
+                    </div>
+                    <div class="radio-checkbox-group">
+                        <input type="checkbox" id="hobby4" name="hobbies">
+                        <label for="hobby4">Sport</label>
+                    </div>
+                </div>
+        </div>
+
+        <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    Text Input
+                    <span>+</span>
+                </div>
+                <div class="accordion-body">
+                    <p>A text input is a rectangular field that allows the user to enter and edit text. 
+                        It is used in forms and applications where users need to provide information such as names, email addresses, passwords and so on.
+                        There are different types of text inputs, including single-line text fields, multi-line text areas, number fields, and password fields.
+                    </p>
+
+                    <hr>
+
+                    <div class="text-inputs">
+                        <label for="your_name">Enter your name:</label>
+                        <input type="text" id="your_name" name="your_name">
+                    </div>
+
+                    <div class="text-inputs">
+                        <label for="age">Enter your age:</label>
+                        <input type="number" id="age" name="age" min="1" max="100">
+                    </div>
+
+                    <div class="text-inputs">
+                        <label for="password">Enter your password:</label>
+                        <input type="password" id="password" name="password">
+                    </div>
+                </div>
+        </div>
+
+        <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    Tabs
+                    <span>+</span>
+                </div>
+                <div class="accordion-body">
+                    <p>Tabs allow users to switch between different views or sections of content within the same window or page.
+                        Each tab represents a different category or topic, and clicking on a tab displays the corresponding content while hiding the others.
+                        Tabs are commonly used in web browsers, applications, and websites to organize information.
+                    </p>
+
+                    <hr>
+
+                    <div class="tabs">
+                        <div role="tablist" class="manual">
+                            <button id="tab-1" type="button" role="tab" aria-selected="true" aria-controls="tabpanel-1">
+                                <span class="focus">Python</span>
+                            </button>
+                            <button id="tab-2" type="button" role="tab" aria-selected="false" aria-controls="tabpanel-2" tabindex="-1">
+                                <span class="focus">Java</span>
+                            </button>
+                            <button id="tab-3" type="button" role="tab" aria-selected="false" aria-controls="tabpanel-3" tabindex="-1">
+                                <span class="focus">C#</span>
+                            </button>
+                            <button id="tab-4" type="button" role="tab" aria-selected="false" aria-controls="tabpanel-4" tabindex="-1">
+                                <span class="focus">Kotlin</span>
+                            </button>
+                    </div>
+
+                    <div id="tabpanel-1" role="tabpanel" aria-labelledby="tab-1">
+                        <p>Python is a high-level, general-purpose programming language. Its design philosophy emphasizes code readability with the use of significant indentation. Python is dynamically type-checked and garbage-collected.</p>
+                    </div>
+                    <div id="tabpanel-2" role="tabpanel" aria-labelledby="tab-2" class="is-hidden">
+                        <p>Java is a high-level, general-purpose, memory-safe, object-oriented programming language. It is intended to let programmers write once, run anywhere, meaning that compiled Java code can run on all platforms that support Java without the need to recompile.</p>
+                    </div>
+                    <div id="tabpanel-3" role="tabpanel" aria-labelledby="tab-3" class="is-hidden">
+                        <p>C# is a general-purpose high-level programming language supporting multiple paradigms. C# encompasses static typing, strong typing, lexically scoped, imperative, declarative, functional, generic, object-oriented, and component-oriented programming disciplines.</p>
+                    </div>
+                    <div id="tabpanel-4" role="tabpanel" aria-labelledby="tab-4" class="is-hidden">
+                        <p>Kotlin is a cross-platform, statically typed, general-purpose programming language with type inference. It is designed to be fully interoperable with Java, and its standard library is based on the Java Class Library.</p>
+                    </div>
+                </div>
+        </div>
+        </div>
+
+        <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    Button
+                    <span>+</span>
+                </div>
+                <div class="accordion-body">
+                    <p>A button is a clickable control element that triggers an action when pressed. Buttons are used to submit forms, trigger events, or navigate to different pages.
+                        They can be styled in various ways to indicate their purpose, such as primary buttons for main actions and secondary buttons for less important actions.
+                    </p>
+
+                    <hr>
+
+                    <div class="buttons">
+                        <button type="button" class="btn primary">Submit</button>
+                        <button type="button" class="btn secondary">Cancel</button>
+                        <button type="button" class="btn danger">Delete my account</button>
+                    </div>
+
+                </div>
+        </div>
+
+        <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    Text Label
+                    <span>+</span>
+                </div>
+                <div class="accordion-body">
+                    <p>A text label is used to provide context or instructions for other UI elements, such as form fields.
+                        Some examples of text labels were listed together with other elements.
+                    </p>
+
+                    <hr>
+
+                    <div class="text-inputs">
+                        <label for="your_email">Email:</label>
+                        <input type="email" id="your_email" name="your_email">
+                    </div>
+
+                    <div class="radio-checkbox-group">
+                        <input type="checkbox" id="check" name="check">
+                        <label for="check">I agree to the terms and conditions</label>
+                    </div>
+
+                </div>
+        </div>
+
+        <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    Link
+                    <span>+</span>
+                </div>
+                <div class="accordion-body">
+                    <p>A link allows users to navigate to another page or section within the same page.
+                        Links are typically styled to stand out from regular text, often using underlines or different colors.
+                    </p>
+
+                    <hr>
+
+                    <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Text_styling/Styling_links">A link to another page</a>
+                </div>
+        </div>
+
+        <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    Tooltip
+                    <span>+</span>
+                </div>
+                <div class="accordion-body">
+                    <p>A tooltip is a small, interactive pop-up box that appears when a user hovers over or focuses on an element.
+                        Tooltips provide additional information or context about the element.
+                        They are used to explain the purpose of buttons, provide hints for form fields or display extra details about items in a list.
+                    </p>
+
+                    <hr>
+                    <button class="btn primary tooltip">Hover over me! <span class="tooltiptext">This is a tooltip for this button</span></button>
+                </div>
+        </div>
+
+        <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    Dropdown List
+                    <span>+</span>
+                </div>
+                <div class="accordion-body">
+                    <p>A dropdown list is an element that allows users to select one option from a list of choices.
+                        When the user clicks on the dropdown, a list of options appears, and the user can select one by clicking on it.
+                        Dropdown lists are used in forms and applications where space is limited but there are a lot of options, and they help to keep the interface clean and organized.
+                    </p>
+
+                    <hr>
+                    <div class="dropdown">
+                        <button onclick="toggleDropdown()" class="btn primary dropbtn">Select a continent</button>
+                        <div id="dropdown" class="dropdown-content">
+                            <a href="#">Africa</a>
+                            <a href="#">Asia</a>
+                            <a href="#">Europe</a>
+                            <a href="#">North America</a>
+                            <a href="#">Australia</a>
+                            <a href="#">Antarctica</a>
+                            <a href="#">South America</a>
+                        </div>
+                    </div>
+                </div>
+        </div>
+
+        <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    Data Grid
+                    <span>+</span>
+                </div>
+                <div class="accordion-body">
+                    <p>A data grid is a table that displays data in rows and columns, allowing users to view and often to sort, filter, and edit information.
+                        Data grids are commonly used in applications that require the presentation of large datasets, such as spreadsheets, databases, and administrative interfaces.
+                    </p>
+
+                    <hr>
+                    <div class="data-grid">
+                        <h4 id="gridLabel">Financial transactions September 1st - September 5th</h4>
+                        <div class="table-wrap">
+                        <table id="ex-grid" role="grid" aria-labelledby="gridLabel" class="data">
+                        <tbody><tr>
+                            <th id="dateHeader">Date</th>
+                            <th>Type</th>
+                            <th>Description</th>
+                            <th>Amount</th>
+                            <th>Balance</th>
+                        </tr>
+                        <tr>
+                            <td tabindex="-1">01.09.2025</td>
+                            <td tabindex="-1">Deposit</td>
+                            <td tabindex="-1">Cash Deposit</td>
+                            <td tabindex="-1">$1,000,000.00</td>
+                            <td tabindex="-1">$1,000,000.00</td>
+                        </tr>
+                        <tr>
+                            <td tabindex="-1">02.09.2025</td>
+                            <td tabindex="-1">Debit</td>
+                            <td tabindex="-1">Grocery</td>
+                            <td tabindex="-1">$250.00</td>
+                            <td tabindex="-1">$999,750.00</td>
+                        </tr>
+                        <tr>
+                            <td tabindex="-1">03.09.2025</td>
+                            <td tabindex="-1">Debit</td>
+                            <td tabindex="-1">Coffee</td>
+                            <td tabindex="-1">$9.00</td>
+                            <td tabindex="-1">$999,741.00</td>
+                        </tr>
+                        <tr>
+                            <td tabindex="-1">04.09.2025</td>
+                            <td tabindex="-1">Debit</td>
+                            <td tabindex="-1">Gas Station</td>
+                            <td tabindex="-1">$88.00</td>
+                            <td tabindex="-1">$999,653.00</td>
+                        </tr>
+                        <tr>
+                            <td tabindex="-1">05.09.2025</td>
+                            <td tabindex="-1">Debit</td>
+                            <td tabindex="-1">Restaurant</td>
+                            <td tabindex="-1">$3,421.00</td>
+                            <td tabindex="-1">$996,232.00</td>
+                        </tr>
+                        </tbody></table></div>
+                    </div>
+                </div>
+        </div>
+
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,313 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+header{
+    text-align: center;
+    background-color: #87ceeb;
+    padding: 20px;
+}
+
+h2{
+    margin-top: 10px;
+}
+
+main {
+    width: 100%;
+    max-width: 85vw;
+    margin: 20px auto;
+    border: 1px solid #8c9ea2;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.accordion-item {
+    border-bottom: 1px solid #8c9ea2;
+}
+
+.accordion-item:last-child {
+    border-bottom: none;
+}
+
+.accordion-header {
+    background-color: lightblue;
+    padding: 15px;
+    cursor: pointer;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.accordion-header:hover {
+    background-color: #87ceeb;
+}
+
+.accordion-body {
+    display: none;
+    padding: 15px;
+    background-color: #fff;
+}
+
+.accordion-body.active {
+    display: block;
+}
+
+.accordion-body p {
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+hr{
+    margin: 10px 0;
+}
+
+.radio-checkbox-group{
+    line-height: 1.6;
+}
+
+.text-inputs{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 5px;
+}
+
+.text-inputs input{
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Tabs styles */
+[role="tablist"] {
+  min-width: 100%;
+}
+
+[role="tab"],
+[role="tab"]:focus,
+[role="tab"]:hover {
+  display: inline-block;
+  position: relative;
+  z-index: 2;
+  top: 2px;
+  margin: 0;
+  margin-top: 4px;
+  padding: 3px 3px 4px;
+  border: 1px solid hsl(219deg 1% 72%);
+  border-bottom: 2px solid hsl(219deg 1% 72%);
+  border-radius: 5px 5px 0 0;
+  background: hsl(220deg 20% 94%);
+  outline: none;
+  font-weight: bold;
+  max-width: 22%;
+  overflow: hidden;
+  text-align: left;
+  cursor: pointer;
+}
+
+[role="tab"][aria-selected="true"] {
+  padding: 2px 2px 4px;
+  margin-top: 0;
+  border-width: 2px;
+  border-top-width: 6px;
+  border-top-color: #87ceeb;
+  border-bottom-color: hsl(220deg 43% 99%);
+  background: hsl(220deg 43% 99%);
+}
+
+[role="tab"][aria-selected="false"] {
+  border-bottom: 1px solid hsl(219deg 1% 72%);
+}
+
+[role="tab"] span.focus {
+  display: inline-block;
+  margin: 2px;
+  padding: 4px 6px;
+}
+
+[role="tab"]:hover span.focus,
+[role="tab"]:focus span.focus,
+[role="tab"]:active span.focus {
+  padding: 2px 4px;
+  border: 2px solid #87ceeb;
+  border-radius: 3px;
+}
+
+[role="tabpanel"] {
+  padding: 5px;
+  border: 2px solid hsl(219deg 1% 72%);
+  border-radius: 0 5px 5px;
+  background: hsl(220deg 43% 99%);
+  width: 100%;
+  overflow: auto;
+}
+
+[role="tabpanel"].is-hidden {
+  display: none;
+}
+
+/* Button styles */
+.buttons{
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.btn {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn.primary {
+    background-color: lightblue;
+}
+
+.btn.secondary {
+    background-color: #ccc;
+}
+
+.btn.danger {
+    background-color: #ff4d4d;
+    color: white;
+}
+
+.btn.primary:hover {
+    background-color: #87ceeb;
+}
+
+.btn.secondary:hover {
+    background-color: #bbb;
+}
+
+.btn.danger:hover {
+    background-color: #e60000;
+}
+
+/* Tooltip styles */
+.tooltip {
+    position: relative;
+    display: inline-block;
+}
+
+.tooltip .tooltiptext {
+    visibility: hidden;
+    width: 120px;
+    background-color: #bbb;
+    text-align: center;
+    padding: 5px 0;
+    border-radius: 6px;
+
+    /* Position the tooltip text */
+    position: absolute;
+    z-index: 1;
+    top:-5px;
+    left: 105%;
+}
+
+    /* Show the tooltip text when hovering over the .tooltip class */
+.tooltip:hover .tooltiptext {
+    visibility: visible;
+}
+
+/* Tooltip arrow */
+
+.tooltip .tooltiptext::after {
+    content: " ";
+    position: absolute;
+    top: 50%;
+    right: 100%; /* To the left of the tooltip */
+    margin-top: -5px;
+    border-width: 5px;
+    border-style: solid;
+    border-color: transparent #bbb transparent transparent;
+}
+
+/* Dropdown styles */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-content {
+    display: none;
+    position: relative;
+    background-color: white;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+    border-radius: 6px;
+    z-index: 1;
+}
+
+.dropdown-content a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    border-radius: 6px;
+}
+
+.dropdown-content a:hover {
+    background-color: #f1f1f1;
+}
+
+.show {
+    display: block;
+}
+
+/* Datagrid styles */
+.data-grid {
+  font-family: Arial, sans-serif;
+  margin: 20px 0;
+}
+
+.data-grid h4 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.data {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.data th, .data td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.data th {
+  background-color: #f7f7f7;
+  cursor: pointer;
+  user-select: none;
+  position: relative;
+}
+
+.data tr:hover td {
+  background-color: #f9f9f9;
+}
+
+.data th.sort-asc::after {
+  content: " ▲";
+  font-size: 12px;
+  color: #333;
+}
+
+.data th.sort-desc::after {
+  content: " ▼";
+  font-size: 12px;
+  color: #333;
+}
